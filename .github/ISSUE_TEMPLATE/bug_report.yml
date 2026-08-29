@@ -1,0 +1,167 @@
+name: "🐞 Bug Report"
+description: "Report a problem with ModSwitch"
+title: "[🐞 Bug]: "
+labels:
+  - bug
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        🐞 **Found a bug?**
+
+        Thanks for helping improve ModSwitch!
+        
+        Please provide enough information for us to reproduce and investigate
+        the issue. Reports such as "it doesn't work" without additional
+        details may not be actionable.
+
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: "🎮 Minecraft version"
+      description: "Which Minecraft version are you using?"
+      placeholder: "1.21.11"
+    validations:
+      required: true
+
+  - type: input
+    id: modswitch-version
+    attributes:
+      label: "🧩 ModSwitch version"
+      description: "Which version of ModSwitch are you using?"
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: fabric-loader-version
+    attributes:
+      label: "🧵 Fabric Loader version"
+      description: "Which Fabric Loader version are you using?"
+      placeholder: "0.19.3"
+    validations:
+      required: true
+
+  - type: input
+    id: fabric-api-version
+    attributes:
+      label: "📦 Fabric API version"
+      description: "Which Fabric API version are you using?"
+      placeholder: "0.xx.x"
+    validations:
+      required: true
+
+  - type: input
+    id: mod-menu-version
+    attributes:
+      label: "📋 Mod Menu version"
+      description: "Which Mod Menu version are you using?"
+      placeholder: "17.0.0"
+    validations:
+      required: false
+
+  - type: input
+    id: java-version
+    attributes:
+      label: "☕ Java version"
+      description: "Which Java version is Minecraft running on?"
+      placeholder: "Java 21"
+    validations:
+      required: true
+
+  - type: textarea
+    id: bug-description
+    attributes:
+      label: "🐞 Describe the bug"
+      description: "Clearly describe what went wrong."
+      placeholder: |
+        ModSwitch reports an error when I try to enable...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "🔁 Steps to reproduce"
+      description: "Provide the exact steps needed to reproduce the issue."
+      placeholder: |
+        1. Open ModSwitch
+        2. Select a mod
+        3. Click Enable
+        4. Restart Minecraft
+        5. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "✅ Expected behavior"
+      description: "What did you expect ModSwitch to do?"
+      placeholder: |
+        The mod should become enabled after restarting Minecraft.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "❌ Actual behavior"
+      description: "What actually happened?"
+      placeholder: |
+        The mod still shows as pending enable...
+    validations:
+      required: true
+
+  - type: textarea
+    id: mods-involved
+    attributes:
+      label: "🧱 Mods involved"
+      description: "List the relevant mods and their versions."
+      placeholder: |
+        ModSwitch 1.0.0
+        Sodium 0.8.7
+        Iris 1.10.7
+        ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "📜 Logs"
+      description: |
+        Attach or paste the relevant part of latest.log, crash reports,
+        or other logs. Please use a code block for pasted logs.
+      placeholder: |
+        Paste relevant log output here
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "📸 Screenshots or additional information"
+      description: "Add screenshots, pending.json contents, or anything else useful."
+      placeholder: |
+        Drag and drop screenshots here, or provide additional details.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "☑️ Checklist"
+      options:
+        - label: "I have searched existing issues for duplicates."
+          required: true
+        - label: "I am using a supported Minecraft version."
+          required: true
+        - label: "I am using the latest available ModSwitch version."
+          required: true
+        - label: "I have provided clear reproduction steps."
+          required: true
+        - label: "I have provided the relevant logs."
+          required: true
