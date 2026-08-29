@@ -1,0 +1,192 @@
+name: "🧩 Compatibility Issue"
+description: "Report a compatibility problem between ModSwitch and another mod or modpack"
+title: "[🧩 Compatibility]: "
+labels:
+  - compatibility
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        🧩 **Compatibility problem?**
+
+        Use this form when ModSwitch behaves incorrectly because of an
+        interaction with another mod, a modpack, or a specific configuration.
+
+        Please provide enough information to identify the compatibility issue.
+        Reports such as "ModSwitch doesn't work with X" without details may
+        not contain enough information to investigate the problem.
+
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: "🎮 Minecraft version"
+      description: "Which Minecraft version are you using?"
+      placeholder: "1.21.11"
+    validations:
+      required: true
+
+  - type: input
+    id: modswitch-version
+    attributes:
+      label: "🧩 ModSwitch version"
+      description: "Which version of ModSwitch are you using?"
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: fabric-loader-version
+    attributes:
+      label: "🧵 Fabric Loader version"
+      description: "Which Fabric Loader version are you using?"
+      placeholder: "0.19.3"
+    validations:
+      required: true
+
+  - type: input
+    id: fabric-api-version
+    attributes:
+      label: "📦 Fabric API version"
+      description: "Which Fabric API version are you using?"
+      placeholder: "0.xx.x"
+    validations:
+      required: true
+
+  - type: input
+    id: java-version
+    attributes:
+      label: "☕ Java version"
+      description: "Which Java version is Minecraft running on?"
+      placeholder: "Java 21"
+    validations:
+      required: true
+
+  - type: input
+    id: conflicting-mod
+    attributes:
+      label: "🧱 Mod or modpack involved"
+      description: "Which mod, mods, or modpack appears to be involved?"
+      placeholder: "Sodium 0.8.7 / MyModpack 1.2.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: compatibility-description
+    attributes:
+      label: "🧩 Describe the compatibility issue"
+      description: "Explain what appears to be incompatible."
+      placeholder: |
+        ModSwitch works normally until Sodium is installed.
+        When I...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "🔁 Steps to reproduce"
+      description: "Provide the smallest set of steps that reproduces the problem."
+      placeholder: |
+        1. Install ModSwitch
+        2. Install ...
+        3. Open ModSwitch
+        4. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "✅ Expected behavior"
+      description: "What should happen?"
+      placeholder: |
+        ModSwitch should detect the mod normally and allow it to be enabled.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "❌ Actual behavior"
+      description: "What happens instead?"
+      placeholder: |
+        ModSwitch reports an incorrect dependency error...
+    validations:
+      required: true
+
+  - type: textarea
+    id: mod-list
+    attributes:
+      label: "📦 Mod list"
+      description: "List the relevant mods and versions. For a modpack issue, attach or paste the complete mod list if possible."
+      placeholder: |
+        ModSwitch 1.0.0
+        Sodium 0.8.7
+        Iris 1.10.7
+        ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: test-without-mod
+    attributes:
+      label: "🧪 Does the issue occur without the other mod?"
+      description: "This helps determine whether the problem is caused by the compatibility interaction."
+      options:
+        - "Yes"
+        - "No"
+        - "I have not tested this"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: test-with-minimal-setup
+    attributes:
+      label: "🔬 Did you test with a minimal setup?"
+      description: "For example, ModSwitch + the suspected mod + required dependencies."
+      options:
+        - "Yes"
+        - "No"
+        - "Not possible"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "📜 Logs"
+      description: |
+        Attach or paste relevant parts of latest.log, crash reports,
+        or ModSwitch-related logs.
+      placeholder: |
+        Paste relevant log output here
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "📸 Screenshots or additional information"
+      description: "Add screenshots, configuration details, pending.json contents, or other useful information."
+      placeholder: |
+        Drag and drop screenshots here, or provide additional details.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "☑️ Checklist"
+      options:
+        - label: "I have searched existing issues for duplicates."
+          required: true
+        - label: "I have provided the versions of the relevant mods."
+          required: true
+        - label: "I have provided clear reproduction steps."
+          required: true
+        - label: "I have provided the relevant logs."
+          required: true
+        - label: "I have tested the issue without the suspected mod when possible."
+          required: true
