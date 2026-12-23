@@ -9,7 +9,8 @@
 	],
 	"contact": {
 		"homepage": "https://modrinth.com/mod/modswitch",
-		"issues": "https://github.com/Redquu/ModSwitch/issues"
+		"issues": "https://github.com/Redquu/ModSwitch/issues",
+		"sources": "https://github.com/Redquu/ModSwitch"
 	},
 	"license": "MIT",
 	"icon": "assets/modswitch/icon.png",

@@ -132,8 +132,9 @@ public final class ModScanner {
          * FABRIC API
          * ========================================================
          *
-         * Fabric API is required by ModSwitch, but it is not
-         * user-manageable from this screen.
+         * Fabric API is needed by many mods (including Mod Menu),
+         * so it is hidden from this screen to avoid breaking an
+         * install by accident.
          *
          * It remains on disk and remains discoverable through
          * FabricLoader for dependency validation.
