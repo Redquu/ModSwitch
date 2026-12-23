@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "modswitch",
+	"version": "${version}",
+	"name": "ModSwitch",
+	"description": "A client-side mod manager for enabling and disabling Fabric mods.",
+	"authors": [
+		"Redqu"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/modswitch",
+		"issues": "https://github.com/Redquu/ModSwitch/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/modswitch/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.modswitch.ModSwitch"
+		],
+		"client": [
+			"com.modswitch.client.ModSwitchClient"
+		],
+		"modmenu": [
+			"com.modswitch.client.ModMenuIntegration"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"modmenu": ">=17.0.0"
+	}
+}
