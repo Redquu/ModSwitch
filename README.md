@@ -48,7 +48,7 @@ Updated mod state
 ## 📦 Installation
 
 1. Install [Fabric Loader](https://fabricmc.net/use/).
-2. Install the required [Fabric API](https://modrinth.com/mod/fabric-api).
+2. Install [Fabric API](https://modrinth.com/mod/fabric-api) (required by Mod Menu).
 3. Install [Mod Menu](https://modrinth.com/mod/modmenu).
 4. Place the ModSwitch JAR into your `mods` folder.
 5. Start Minecraft.
@@ -60,7 +60,7 @@ ModSwitch currently requires:
 - Fabric Loader `>= 0.19.3`
 - Minecraft `1.21.11`
 - Java `>= 21`
-- Fabric API
+- Fabric API (required by Mod Menu)
 - Mod Menu `>= 17.0.0`
 
 ## 🔧 Usage
