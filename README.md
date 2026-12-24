@@ -111,6 +111,5 @@ See [LICENSE](LICENSE) for the full license text.
 
 ## 🔗 Links
 
-- [Modrinth](https://modrinth.com/mod/modswitch)
 - [GitHub Issues](https://github.com/Redquu/ModSwitch/issues)
 - [GitHub Repository](https://github.com/Redquu/ModSwitch)
